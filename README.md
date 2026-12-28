@@ -2,6 +2,8 @@
 An android files, app management with Shizako, Shizuku capabilities like Canta. Built fully open source no trackers, based on systems like Twig, Canta, App Manager, And Obtainium. 
 
 
+<img width="1536" height="1024" alt="1000082386" src="https://github.com/user-attachments/assets/cd56082e-056c-40e5-9c2d-fc577b1f5906" />
+
 Maclean Files
 
 Private • Open Source • No Tracking • Customizable
